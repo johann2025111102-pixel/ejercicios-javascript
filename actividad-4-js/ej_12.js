@@ -1,0 +1,18 @@
+console.log("===== Ejercicio 12 =====");
+
+// Función que multiplica todos los elementos de un arreglo
+function multiplicarArreglo(arreglo) {
+
+  let resultado = 1;
+
+  for (let i = 0; i < arreglo.length; i++) {
+    resultado *= arreglo[i];
+  }
+
+  return resultado;
+}
+
+// Pruebas
+console.log(multiplicarArreglo([4, 1, 2, 3])); // 24
+console.log(multiplicarArreglo([1, 2, 3, 4, 5, 6, 7, 8])); // 40320
+console.log(multiplicarArreglo([])); // 1
